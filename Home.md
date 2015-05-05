@@ -1,8 +1,45 @@
 Minimum Viable Product
 
+Welcome Screen
+- Drawsaurus icon
+- PLAY button
+- PLAY WITH FRIENDS (FB login)
+
+Home Screen 
+- USER BAR (includes: profile button, currency....etc)
+- NEW GAME
+- NEW GAME WITH FRIENDS
+- GAMES IN PROGRESS
+- PAST GAMES
+- SETTINGS BUTTON
+- INFO BUTTON 
+
+Drawing Screen 
+- PROGRESS BAR 
+- CANVAS
+- CLUE/SENTENCE
+- ART SUPPLIES
+- SEND BUTTON
+
+Guessing Screen
+- PROGRESS BAR
+- DRAWING
+- GUESSING BOX
+- SEND BUTTON
+
+Gallery View 
+- EVERYTHING
+- SAVE TO DEVICE
+- SHARE TO SOCIAL MEDIA
+
+
+OTHER STUFFS:
 - Time limit
+- Animation to explain game
+- Number of players (8 or 10 or more?)
 - Skinning/pretty-ish graphics
-- Share button on results screen (top and bottom)
+- Standardize graphics for "drawing" and "guessing"
+- Share button on gallery screen (top and bottom)
 - investigate other social networks for sign-in/finding friends (game center?)
 
 
