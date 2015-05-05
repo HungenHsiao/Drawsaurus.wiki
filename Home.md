@@ -7,7 +7,7 @@ Minimum Viable Product
 
 
 
-Later stage
+Later stage :)
 
 - gallery of other people's games
 - reveal game up to your turn once you finish
